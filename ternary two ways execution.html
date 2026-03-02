@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" name="" id="input">
+    <button type="submit" value="check" id="check" onclick="ternary()">check</button>
+<!-----------------same but different way no 1-->
+    <script>
+        function ternary(){
+            var a = document.getElementById("input").value;
+            a =="rahman" ? window.alert("user found") : window.alert("user not found");
+        }
+    </script>
+
+    <!---------same but in different ways no 2------->
+    <script>
+        function ternary(){
+            var a = document.getElementById("input").value;
+             var b = a =="rahman" ? "user found" : "user not found";
+             window.alert(b)
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" name="" id="number" oninput="even_odd()">
+    <button type="submit" value="check"></button>
+
+    <p id="result"></p>
+
+    <script>
+        function even_odd(){
+            var a = document.getElementById("number").value;
+            var result =a/2==0 ? "even number" : "odd number";
+            var b = document.getElementById("result").innerHTML =result;
+        }
+    </script>
+</body>
+</html>
